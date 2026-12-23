@@ -1,6 +1,6 @@
 ### ¡Hola, soy Brandon! / Hi, I'm Brandon!
 
-Soy **Ingeniero en Informática Full Stack** egresado de Duoc UC, especializado en el desarrollo de aplicaciones web de punta a punta, integración de IA/OCR aplicada, datos en la nube y ciberseguridad.  
+Soy **Ingeniero en Informática Full Stack** Tiutlado, especializado en el desarrollo de aplicaciones web de punta a punta, integración de IA/OCR aplicada, datos en la nube y ciberseguridad.  
 *Full Stack Software Engineer graduated from Duoc UC, focused on end-to-end web apps, applied AI/OCR, cloud data, and cybersecurity.*
 
 - Trabajando en proyectos propios: **RutaControl** (PWA con IA/OCR), **Locos Materos** y **SIAc** (Sistema Biométrico IoT)
